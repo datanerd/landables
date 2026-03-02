@@ -1,0 +1,30 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon files
+Icon?
+
+# Thumbnails
+._*
+
+# Spotlight files
+.Spotlight-V100
+
+# Trash files
+.Trashes
+
+# macOS volume info
+.VolumeIcon.icns
+
+# macOS metadata
+.fseventsd
+
+# macOS resource forks
+*.AppleDouble
+
+# macOS temporary files
+.TemporaryItems
+.TemporaryItems/*
+.apdisk
